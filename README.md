@@ -143,16 +143,6 @@ python app.py
 
 ---
 
-## 📊 Project Outcomes
-
-- ✅ Built an AI-powered legal document simplification platform.
-- 📖 Improved readability of complex legal documents.
-- ⏱️ Reduced document review time through AI-assisted simplification.
-- 🌍 Increased legal accessibility for non-technical users.
-- 💡 Demonstrated practical application of NLP and LLMs in LegalTech.
-
----
-
 ## 🚀 Future Enhancements
 
 - 🌐 Multi-language document support
